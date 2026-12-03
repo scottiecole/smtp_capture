@@ -1,0 +1,3 @@
+smtp_creds.txt
+*.pem
+__pycache__/
